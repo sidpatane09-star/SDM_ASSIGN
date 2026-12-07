@@ -1,0 +1,6 @@
+@import "tailwindcss";
+@plugin "daisyui";
+
+.h1-title {
+    @apply text-3xl font-bold
+}
